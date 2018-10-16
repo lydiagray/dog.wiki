@@ -1,0 +1,45 @@
+# How to create and set-up a new React project
+## Github
+* Create your new repository
+## TeamCity
+* Create your new TeamCity project
+* In your new project, create the Build configuration and add the following build steps:
+1. Runner type = Command line, Step name = Install dependencies, Custom script = npm install
+2. Runner type = Command line, Step name = Lint, Custom script = npm run lint
+3. Runner type = Command line, Step name = Run tests, Custom script = npm run test:coverage
+4. Runner type = Command line, Step name = Bundle, Custom script = npm run build
+## S3 Bucket
+* In Services, search for s3 and locate smbc-react-assets
+* For each environment, create a new folder for the repo (No bucket settings for encryption)
+## TeamCity
+* Create the Integration (Int) configuration and add the following build step:
+1. Runner type = Command line, Step name = S3 bucket, Custom script = ????
+* Add the general settings (can be copied from direct-debit or reductions)
+* Add artifact path to Build
+* Add artifact dependency to Int (check the box for clean destination path)
+* Repeat the build step for Qa, Staging, and Prod **Remember to change the file path in the custom script for each one**
+* Add snapshot dependency to Int, Qa, Staging, and Prod
+* Set triggers (Int = Finish build trigger, Qa/Staging/Prod = no triggers)
+## Repo
+* Add a package.json
+* You can add packages manually, but it's probably quicker and easier to copy this from a similar repo and remove the packages you know you wont need. 
+* Run npm install
+* Add .gitignore with the following:
+1. node_modules/*
+2. build/*
+3. .env.local
+4. package-lock.json
+5. .vscode/*
+6. coverage/*
+7. dist/*
+* Add setupJest.js and insert 
+1. global.fetch = require('jest-fetch-mock')
+* Push to github
+## Frontend
+* Add a Controller (empty MVC) and setup (use direct-debit or reductions for reference)
+* Add a View folder for the feature and inside that create an index (copy the contents from direct-debit or reductions and amend as needed - **Make sure you use _layout-semantic**)
+* Add the feature to the ReactAppsConfiguration for each environment in the app-config/appsettings for each environment (make sure the s3 bucket path is correct for each environment)
+* Add a feature flag to each appsettings (Base = false, Local/Int/Qa = true, Staging/Prod = false)
+* Add the feature flag check to the Controller
+## Repo
+* Create .babelrc and copy the content from direct-debit or reductions
