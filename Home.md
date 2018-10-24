@@ -53,7 +53,7 @@
   * Inside components create 3 folders called App, Provider, and Dog
     * Inside Provider create index.js and follow direct-debit as a guide for the contents
     * Inside Dog create index.js and create a component page called Dog (you can use direct-debit as a guide)
-    * Inside App create index.js and follow direct-debit as a guide for the contents
+    * Inside App create index.js and follow direct-debit as a guide for the contents (use the Dog component in the first instance)
 * Inside src create a folder called context
   * Inside context create index.js and copy from direct-debit
 * Run npm start and navigate to the page you set up in App index.js and you should see your page
