@@ -20,7 +20,7 @@
 * Repeat the build step for Qa, Staging, and Prod **Remember to change the file path in the custom script for each one**
 * Add snapshot dependency to Int, Qa, Staging, and Prod
 * Set triggers (Int = Finish build trigger, Qa/Staging/Prod = no triggers)
-## Repo
+## React project
 * Add a package.json
 * You can add packages manually, but it's probably quicker and easier to copy this from a similar repo and remove the packages you know you wont need. 
 * Run npm install
@@ -41,5 +41,5 @@
 * Add the feature to the ReactAppsConfiguration for each environment in the app-config/appsettings for each environment (make sure the s3 bucket path is correct for each environment)
 * Add a feature flag to each appsettings (Base = false, Local/Int/Qa = true, Staging/Prod = false)
 * Add the feature flag check to the Controller
-## Repo
+## React project
 * Create .babelrc and copy the content from direct-debit or reductions
