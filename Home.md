@@ -48,12 +48,12 @@
 * Create webpack.config.js and copy the content from direct-debit or reductions
 * Create index.html and copy the content from direct-debit or reductions (make sure you have all 3 stylesheet links)
 * Create a folder called src
-  * Inside src create index.js (you can copy the contents from direct-debit)
-  * Inside src create a folder called components
-    * Inside components create a folder called App and a folder called Provider and a folder called Dog
-      * Inside Provider create index.js and follow direct-debit as a guide for the contents
-      * Inside Dog create index.js and create a component page called Dog (you can use direct-debit as a guide)
-      * Inside App create index.js and follow direct-debit as a guide for the contents
-  * Inside src create a folder called context
-    * Inside context create index.js and copy from direct-debit
+* Inside src create index.js (you can copy the contents from direct-debit)
+* Inside src create a folder called components
+  * Inside components create 3 folders called App, Provider, and Dog
+    * Inside Provider create index.js and follow direct-debit as a guide for the contents
+    * Inside Dog create index.js and create a component page called Dog (you can use direct-debit as a guide)
+    * Inside App create index.js and follow direct-debit as a guide for the contents
+* Inside src create a folder called context
+  * Inside context create index.js and copy from direct-debit
 * Run npm start and navigate to the page you set up in App index.js and you should see your page
