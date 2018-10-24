@@ -4,16 +4,16 @@
 ## TeamCity
 * Create your new TeamCity project
 * In your new project, create the Build configuration and add the following build steps:
-Runner type = Command line, Step name = Install dependencies, Custom script = npm install
-Runner type = Command line, Step name = Lint, Custom script = npm run lint
-Runner type = Command line, Step name = Run tests, Custom script = npm run test:coverage
-Runner type = Command line, Step name = Bundle, Custom script = npm run build
+  * Runner type = Command line, Step name = Install dependencies, Custom script = npm install
+  * Runner type = Command line, Step name = Lint, Custom script = npm run lint
+  * Runner type = Command line, Step name = Run tests, Custom script = npm run test:coverage
+  * Runner type = Command line, Step name = Bundle, Custom script = npm run build
 ## S3 Bucket
 * In Services, search for s3 and locate smbc-react-assets
 * For each environment, create a new folder for the repo (No bucket settings for encryption)
 ## TeamCity
 * Create the Integration (Int) configuration and add the following build step:
-Runner type = Command line, Step name = S3 bucket, Custom script = ????
+  * Runner type = Command line, Step name = S3 bucket, Custom script = ????
 * Add the general settings (can be copied from direct-debit or reductions)
 * Add artifact path to Build
 * Add artifact dependency to Int (check the box for clean destination path)
@@ -25,15 +25,15 @@ Runner type = Command line, Step name = S3 bucket, Custom script = ????
 * You can add packages manually, but it's probably quicker and easier to copy this from a similar repo and remove the packages you know you wont need. 
 * Run npm install
 * Add .gitignore with the following:
-node_modules/*
-build/*
-.env.local
-package-lock.json
-.vscode/*
-coverage/*
-dist/*
+  * node_modules/*
+  * build/*
+  * .env.local
+  * package-lock.json
+  * .vscode/*
+  * coverage/*
+  * dist/*
 * Add setupJest.js and insert 
-global.fetch = require('jest-fetch-mock')
+  * global.fetch = require('jest-fetch-mock')
 * Push to github
 ## Frontend
 * Add a Controller (empty MVC) and setup (use direct-debit or reductions for reference)
