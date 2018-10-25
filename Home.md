@@ -13,7 +13,7 @@
 * For each environment, create a new folder for the repo (No bucket settings for encryption)
 ## TeamCity
 * Create the Integration (Int) configuration and add the following build step:
-  * Runner type = Command line, Step name = S3 bucket, Custom script = aws s3 cp dist/ <s3 bucket file path> --recursive --acl "public-read" --metadata-directive REPLACE --cache-control no-cache,no-store,must-revalidate
+  * Runner type = Command line, Step name = S3 bucket, Custom script = aws s3 cp dist/ **s3 bucket file path** --recursive --acl "public-read" --metadata-directive REPLACE --cache-control no-cache,no-store,must-revalidate
 * Add the general settings (can be copied from direct-debit or reductions)
 * Add artifact path to Build
 * Add artifact dependency to Int (check the box for clean destination path)
